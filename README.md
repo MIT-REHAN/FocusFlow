@@ -2,7 +2,17 @@
 
 A beautiful, light pastel-blue macOS-style Todo Application built with **Next.js 13**, **TypeScript**, and **Tailwind CSS**. It runs entirely client-side using `localStorage` to save and persist your tasks.
 
+## Preview
 
+---
+
+<img width="1469" height="694" alt="Image" src="https://github.com/user-attachments/assets/cca673b1-b82d-4dc7-bbed-30ea486ed8b5" />
+
+---
+
+<img width="1469" height="716" alt="Image" src="https://github.com/user-attachments/assets/1e90ab15-8558-4d68-929f-8f156e227ff8" />
+
+---
 
 ---
 
